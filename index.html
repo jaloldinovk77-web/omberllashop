@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMBRELLA LUXE | Premium Umbrellas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">UMBRELLA<span>LUXE</span></a>
+
+    <nav class="nav-links">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#collection">Katalog</a>
+        <a href="#brands">Brendlar</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button id="accountBtn" title="Akkaunt"><i class="fa-regular fa-user"></i></button>
+        <button id="cartBtn" title="Savatcha">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cartCount">0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn"><i class="fa-solid fa-bars"></i></button>
+    </div>
+</header>
+
+<!-- HERO CAROUSEL -->
+<section class="hero" id="home">
+    <div class="hero-slide active">
+        <div class="hero-content">
+            <span class="eyebrow">PREMIUM COLLECTION 2026</span>
+            <h1>Yomg'irli kunlar<br><em>ham hashamatli.</em></h1>
+            <p>Eng mashhur brendlarning nafis va sifatli soyabonlari bilan uslubingizni namoyon qiling.</p>
+            <a href="#collection" class="gold-btn">Katalogni ko'rish <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image">
+            <img src="https://media.gucci.com/style/HEXFBFBFB_South_0_160_640x640/1697106614/756003_FACFA_8494_002_100_0000_Light.jpg" alt="Gucci original soyabon">
+        </div>
+    </div>
+
+    <div class="hero-slide">
+        <div class="hero-content">
+            <span class="eyebrow">BRITISH ELEGANCE</span>
+            <h1>Klassika hech<br><em>qachon eskirmaydi.</em></h1>
+            <p>Burberry naqshlari va betakror dizayn bilan har qanday ob-havoda o'zingizga xos bo'ling.</p>
+            <a href="#collection" class="gold-btn">Xarid qilish <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image">
+            <img src="https://cdn.media.amplience.net/i/frasersdev/72139804_o?%24h-ttl%24=&fmt=auto&h=992&sm=scaleFit&upscale=true&w=992" alt="Burberry soyaboni">
+        </div>
+    </div>
+
+    <div class="hero-slide">
+        <div class="hero-content">
+            <span class="eyebrow">TIMELESS LUXURY</span>
+            <h1>Oddiylikdagi<br><em>mukammallik.</em></h1>
+            <p>Minimalistik dizayn va premium sifatni bir joyda kashf eting.</p>
+            <a href="#collection" class="gold-btn">Kashf qilish <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image">
+            <img src="https://saint-laurent.dam.kering.com/m/1339674053bcb81a/Medium-686138RDT051000_E.jpg?v=1" alt="Saint Laurent soyaboni">
+        </div>
+    </div>
+
+    <button class="slide-arrow prev" id="prevSlide"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slide-arrow next" id="nextSlide"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="dots" id="dots"></div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+    <div><i class="fa-solid fa-gem"></i><span><b>Premium dizayn</b><small>Tanlangan kolleksiya</small></span></div>
+    <div><i class="fa-solid fa-truck-fast"></i><span><b>Yetkazib berish</b><small>Qulay buyurtma</small></span></div>
+    <div><i class="fa-solid fa-shield-halved"></i><span><b>Ishonchli xizmat</b><small>Mijozlar e'tibori</small></span></div>
+    <div><i class="fa-solid fa-star"></i><span><b>Maxsus tanlov</b><small>O'ziga xos uslub</small></span></div>
+</section>
+
+<!-- COLLECTION -->
+<section class="collection section" id="collection">
+    <div class="section-heading">
+        <span class="eyebrow">OUR COLLECTION</span>
+        <h2>Bizning <em>kolleksiyamiz</em></h2>
+        <p>Har bir soyabon — o'ziga xos uslub va nafislik.</p>
+    </div>
+
+    <div class="shop-tools">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Barchasi</button>
+            <button class="filter-btn" data-filter="luxury">Luxury</button>
+            <button class="filter-btn" data-filter="classic">Classic</button>
+            <button class="filter-btn" data-filter="folding">Buklanadigan</button>
+        </div>
+        <input type="search" id="searchInput" placeholder="Soyabon qidirish...">
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<!-- BRANDS -->
+<section class="brands section" id="brands">
+    <div class="section-heading">
+        <span class="eyebrow">FASHION HOUSES</span>
+        <h2>Mashhur <em>brendlar</em></h2>
+    </div>
+    <div class="brand-list">
+        <span>GUCCI</span>
+        <span>BURBERRY</span>
+        <span>SAINT LAURENT</span>
+        <span>FOX UMBRELLAS</span>
+        <span>SWAINE</span>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+    <div class="about-image">
+        <img src="https://www.careofcarl.co.uk/bilder/artiklar/zoom/13075010_1.jpg?m=1683116487" alt="Premium qora soyabon">
+    </div>
+    <div class="about-content">
+        <span class="eyebrow">ABOUT UMBRELLA LUXE</span>
+        <h2>Uslubingizni<br><em>har qanday ob-havoda</em><br>saqlang.</h2>
+        <p>UMBRELLA LUXE — zamonaviy dizayn, nafislik va sifatni qadrlaydiganlar uchun yaratilgan premium soyabonlar vitrinasidir.</p>
+        <a href="#collection" class="gold-btn">Kolleksiyani ko'rish</a>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+    <span class="eyebrow">STAY IN STYLE</span>
+    <h2>Yangiliklardan xabardor bo'ling</h2>
+    <p>Yangi kolleksiyalar va maxsus takliflarni kuzatib boring.</p>
+    <form id="newsletterForm">
+        <input type="email" placeholder="Email manzilingiz" required>
+        <button class="gold-btn">Obuna bo'lish</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <div class="footer-main">
+        <div>
+            <a href="#" class="logo">UMBRELLA<span>LUXE</span></a>
+            <p>Har bir yomg'irli kun uchun o'ziga xos uslub.</p>
+        </div>
+        <div>
+            <h4>Sahifalar</h4>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#collection">Katalog</a>
+            <a href="#brands">Brendlar</a>
+        </div>
+        <div>
+            <h4>Aloqa</h4>
+            <a href="tel:+998901234567">+998 90 123 45 67</a>
+            <a href="mailto:info@umbrellaluxe.uz">info@umbrellaluxe.uz</a>
+            <p>Toshkent, O'zbekiston</p>
+        </div>
+        <div>
+            <h4>Ijtimoiy tarmoqlar</h4>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">© 2026 UMBRELLA LUXE. Barcha huquqlar himoyalangan.</div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+        <h2>Savatcha</h2>
+        <button id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-bottom">
+        <div class="total-row"><span>Jami:</span><b id="cartTotal">0 so'm</b></div>
+        <button class="gold-btn full-btn" id="checkoutBtn">Buyurtma berish</button>
+    </div>
+</aside>
+
+<!-- AUTH MODAL -->
+<div class="modal" id="authModal">
+    <div class="modal-box">
+        <button class="modal-close" data-close="authModal"><i class="fa-solid fa-xmark"></i></button>
+        <span class="eyebrow">WELCOME BACK</span>
+        <h2 id="authTitle">Akkauntga kirish</h2>
+        <form id="authForm">
+            <input type="text" id="authName" placeholder="Ismingiz" class="hidden">
+            <input type="email" id="authEmail" placeholder="Email manzilingiz" required>
+            <input type="password" id="authPassword" placeholder="Parol" required minlength="6">
+            <button class="gold-btn full-btn" id="authSubmit">Kirish</button>
+        </form>
+        <p id="authSwitch">Akkauntingiz yo'qmi? <a href="#" id="switchAuth">Ro'yxatdan o'tish</a></p>
+        <p id="authMessage" class="form-message"></p>
+    </div>
+</div>
+
+<!-- ORDER MODAL -->
+<div class="modal" id="orderModal">
+    <div class="modal-box">
+        <button class="modal-close" data-close="orderModal"><i class="fa-solid fa-xmark"></i></button>
+        <span class="eyebrow">YOUR ORDER</span>
+        <h2>Buyurtma berish</h2>
+        <form id="orderForm">
+            <input type="text" id="orderName" placeholder="Ism va familiya" required>
+            <input type="tel" id="orderPhone" placeholder="Telefon raqam (+998...)" required>
+            <input type="text" id="orderAddress" placeholder="Yetkazib berish manzili" required>
+            <textarea id="orderComment" placeholder="Qo'shimcha izoh (ixtiyoriy)"></textarea>
+            <div class="order-total">Buyurtma summasi: <b id="orderTotal">0 so'm</b></div>
+            <button class="gold-btn full-btn">Buyurtmani tasdiqlash</button>
+        </form>
+        <p id="orderMessage" class="form-message"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
